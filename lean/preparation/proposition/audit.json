@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At order one the empty set is allowed and the one-vertex graph is connected. Order zero is excluded by the nonzero instance.",
+      "clause": "connected-oriented-circulant-domain",
+      "conclusion": "The later equivalence is asserted for every graph that satisfies all three antecedents at its specified order.",
+      "definitions": "The natural modulus and its nonzero instance give the finite cyclic residue ring. A finite set records the distinct connection residues.",
+      "dependencies": "Pages seven and eight define the circulant and its oriented connection sets. The simple graph relation symmetrizes adjacency on distinct vertices.",
+      "hypotheses": "The three implications exclude zero, exclude the negative of each member, and require connectedness of the graph obtained by forgetting arc orientations.",
+      "nonvacuity": "At order three the residue one alone generates the directed cycle, so the oriented and connected assumptions can hold simultaneously.",
+      "quantifiers": "The outer universal binders range over every positive graph order and every finite connection set of residues at that order.",
+      "scope_and_credit": "Song and Lin work with connected oriented circulants in Section Four and use generating sets in their Section Five question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The diagonal always selects the zero branch. A nonzero self-negative step cannot belong to an oriented connection set.",
+      "clause": "arc-direction-and-hermitian-adjacency",
+      "conclusion": "The resulting entry is the imaginary unit on a forward arc, its negative on a reverse arc, and zero when both tests fail.",
+      "definitions": "The first test checks the column residue minus the row residue for a forward arc. The second checks the reverse difference.",
+      "dependencies": "The Hermitian adjacency convention is given on page three. The cyclic difference describing an arc is given on page seven.",
+      "hypotheses": "Exclusion of zero makes the diagonal vanish. Disjointness from the negative set makes the two orientation tests mutually exclusive.",
+      "nonvacuity": "On the directed three-cycle the entry from zero to one is the imaginary unit and the transposed entry has the opposite sign.",
+      "quantifiers": "The matrix construction applies to every ordered pair of residues and assigns a complex entry to that row and column.",
+      "scope_and_credit": "The graph and adjacency conventions are those of Song and Lin. The target uses the oriented specialization of their mixed graph matrix.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At order one the representative of zero is coprime to the order. The time zero identity matrix still excludes the origin from the zero transfer set.",
+      "clause": "time-zero-transfer-and-reduced-residues",
+      "conclusion": "The first side of the main equivalence asserts that a vertex has zero transfer precisely when its canonical representative is coprime to the order.",
+      "definitions": "The time evolution is the exponential of negative imaginary time times the Hermitian adjacency matrix. The set of reduced residues uses canonical representatives.",
+      "dependencies": "Page three gives the time evolution and vanishing convention. Page eighteen states the equality with the reduced residue system.",
+      "hypotheses": "Both vertex classes are subsets of the same finite cyclic ring. The matrix entry uses row indexed by the vertex and column indexed by the origin.",
+      "nonvacuity": "The paper supplies a connected order twelve example of zero transfer at the reduced residues. On a directed three-cycle immediate neighbors fail zero transfer.",
+      "quantifiers": "The time condition ranges over every nonnegative real time. The equality of sets is represented by an equivalence at every residue vertex.",
+      "scope_and_credit": "The exact equality is the phenomenon in the independent question at the end of Section Five posed by Xingkun Song and Huiqiu Lin.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zeroth power is the identity matrix. Its entry is zero off the diagonal and one on the diagonal, just as at time zero.",
+      "clause": "walk-power-encoding",
+      "conclusion": "Vanishing of the indicated entry in every natural power expresses exactly the vanishing of the same entry at every nonnegative real time.",
+      "definitions": "The power is taken in the square complex matrix algebra. The matrix is indexed at the vertex and the origin after exponentiation.",
+      "dependencies": "The time to powers correspondence uses the Taylor expansion and Lemma Three dot One on pages three and four. Lean uses matrix powers.",
+      "hypotheses": "Lemma Three dot One relates time evolution to positive powers for distinct vertices. A diagonal pair is assessed directly using the identity matrix.",
+      "nonvacuity": "For any actual arc, its first power entry is nonzero, so the all powers predicate distinguishes adjacent vertices from zero transfer pairs.",
+      "quantifiers": "The inner binder includes every natural power at every vertex in the outer universal vertex clause.",
+      "scope_and_credit": "The matrix power test is credited to Song and Lin. Including power zero extends the off-diagonal reading to the full vertex quantifier.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Each index belongs to its own class because the difference is zero. This holds when the connection set is empty and when the order is one.",
+      "clause": "rational-frequency-class-polynomials",
+      "conclusion": "Evaluating the first polynomial at a primitive root of the graph order gives the Fourier eigenvalue after multiplication by the imaginary unit. The second represents its class.",
+      "definitions": "The first polynomial uses the canonical residues of the product and its negative as exponents. The second sums the monomials for indices in the same eigenvalue class.",
+      "dependencies": "Equation Seven on page eight supplies the Fourier eigenvalues. The minimal polynomial of a primitive root over the rationals makes the divisibility test exact.",
+      "hypotheses": "The modulus is positive and the polynomial coefficient field is rational. Divisibility of the difference by the cyclotomic polynomial of the graph order identifies the class.",
+      "nonvacuity": "For every index the class polynomial includes its own monomial, and evaluation at one counts a nonempty class.",
+      "quantifiers": "A polynomial of each kind is formed at every Fourier index. The first sum ranges over the connection set and the second over all Fourier indices.",
+      "scope_and_credit": "Song and Lin supply the Fourier spectrum and the class sums. Grouping indices by rational polynomial divisibility is the explicit formulation used by the frozen target.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero is never a divisor of a positive natural number. Divisor one is tested and fails because each class polynomial has positive value at one. At order one both sides of the main equivalence are false.",
+      "clause": "exact-common-cyclotomic-orders",
+      "conclusion": "All class polynomials vanish at the root of a vertex exactly when its root order passes the divisor test. The passing orders are precisely the modulus exactly when the zero transfer vertices are the units.",
+      "definitions": "Each vertex yields a root whose order is the modulus divided by the greatest common divisor of the representative and the modulus. Each divisor order occurs for some residue.",
+      "dependencies": "Equation Eleven and Lemma Four dot Two connect the class polynomials to spectral entries. The cyclotomic minimal polynomial and realization of every divisor give both directions.",
+      "hypotheses": "The polynomials are those of the eigenvalue classes and have rational coefficients. The rational minimal polynomial of the root is the cyclotomic polynomial of its order.",
+      "nonvacuity": "The order twelve example has zero transfer at the reduced residues and gives an instance of the equality. The test also allows admissible graphs where neither equality holds.",
+      "quantifiers": "The outer biconditional compares two universal tests. The divisor test includes every natural divisor of the positive order and every Fourier index inside its common divisibility condition.",
+      "scope_and_credit": "The classification question is on page eighteen. Conjecture Four dot One on page sixteen has a restricted order and a one-way parity conclusion, and its recorded refutation pertains to that problem.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "af2f58a2a58abe9366c4ec6280f1c21125cd59ba6c5799ddaed65f91e10fba7d",
+  "repository": "lean4human/L4H-20261211-192837-4C52-CirculantZeroTransferAndReducedResidues",
+  "reviewer_operation": "site-review-R2RZL90V9DRS8LdsTGWciIWFXvcFtWL6lTjlP0Fqn08",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The last paragraph of page eighteen expressly asks for algebraic conditions on the generating set. The frozen clauses retain the connected oriented circulant domain, the full nonnegative time condition, and the equality with all reduced residues. The explicit connection-set test detects all divisor orders by grouping indices with the same Fourier eigenvalue and testing common cyclotomic divisibility. Every divisor order is realized by a vertex, which accounts for both directions of the equality test. The order-one case and the origin are covered by the identity at time zero and by the nonempty spectral classes. The original question and the supporting spectral statements are credited to Xingkun Song and Huiqiu Lin.",
+  "source_digest": "74cc620f007e225e2bf5b13af9ae16044f92b396726b318ef9f6cf26191a55b6",
+  "target_id": "proposition"
+}
