@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-192837-4C52-CirculantZeroTransferAndReducedResidues",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $U(t)=\\exp(-itH)$ and let $S_{n,C}$ be the set of vertices $v$ for which $U(t)_{v,0}=0$ for every real $t\\ge 0$. Write $[a]_n$ for the representative of a residue in $\\{0,\\ldots,n-1\\}$. Determine precise algebraic conditions on the connection set $C$ under which\n$$\nS_{n,C}=\\{v\\in\\mathbb Z/n\\mathbb Z : \\gcd([v]_n,n)=1\\}.\n$$\n\nThe Lean target specifies a criterion in terms of cyclotomic divisibility. Write $\\Phi_d$ for the cyclotomic polynomial of order $d$. For each $0\\le j<n$, form the following polynomials in $\\mathbb Q[X]$:\n$$\nF_j(X)=\\sum_{c\\in C}\\bigl(X^{[jc]_n}-X^{[-jc]_n}\\bigr),\n\\qquad\nP_j(X)=\\sum_{\\substack{0\\le k<n\\\\ \\Phi_n\\mid(F_k-F_j)}}X^k.\n$$\nThe target asserts that the displayed equality for $S_{n,C}$ holds if and only if\n$$\n\\{d\\in\\mathbb Z_{>0} : d\\mid n\\text{ and }\\Phi_d\\mid P_j\\text{ for every }0\\le j<n\\}=\\{n\\}.\n$$\nIn Lean, membership in $S_{n,C}$ is expressed by $(H^m)_{v,0}=0$ for every integer $m\\ge 0$. This is the walk power criterion of Song and Lin for distinct vertices, with $m=0$ accounting for the origin.",
+          "title": "When zero transfer on an oriented circulant graph occurs exactly at the reduced residues",
+          "value": "The criterion determines from the connection set which orders of roots of unity contribute zero transfer. It detects exactly when the vertices with zero transfer are the units of the cyclic residue ring."
+        },
+        "zh": {
+          "statement": "令 $U(t)=\\exp(-itH)$，以 $S_{n,C}$ 表示对每个实数 $t\\ge 0$ 都满足 $U(t)_{v,0}=0$ 的顶点 $v$ 的集合。用 $[a]_n$ 表示剩余类在 $\\{0,\\ldots,n-1\\}$ 中的代表元。求连接集 $C$ 满足下列等式的充要代数条件。\n$$\nS_{n,C}=\\{v\\in\\mathbb Z/n\\mathbb Z : \\gcd([v]_n,n)=1\\}.\n$$\n\nLean 目标采用分圆多项式的整除条件。令 $\\Phi_d$ 表示 以全体本原 $d$ 次单位根为根的分圆多项式。对每个 $0\\le j<n$，在 $\\mathbb Q[X]$ 中定义\n$$\nF_j(X)=\\sum_{c\\in C}\\bigl(X^{[jc]_n}-X^{[-jc]_n}\\bigr),\n\\qquad\nP_j(X)=\\sum_{\\substack{0\\le k<n\\\\ \\Phi_n\\mid(F_k-F_j)}}X^k.\n$$\nLean 目标断言，上述关于 $S_{n,C}$ 的等式成立，当且仅当\n$$\n\\{d\\in\\mathbb Z_{>0} : d\\mid n\\text{ 且对每个 }0\\le j<n\\text{ 均有 }\\Phi_d\\mid P_j\\}=\\{n\\}.\n$$\nLean 中用对每个整数 $m\\ge 0$ 都有 $(H^m)_{v,0}=0$ 来表达 $v\\in S_{n,C}$。当两个顶点互异时，这是原论文的矩阵幂判据。取 $m=0$ 同时处理原点。",
+          "title": "有向循环图的零转移顶点何时恰为既约剩余类",
+          "value": "该判据直接从连接集确定哪些阶的单位根对应零转移，从而判断零转移顶点是否恰为循环剩余类环的可逆元。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Xingkun Song",
+          "Huiqiu Lin"
+        ],
+        "locator": "Section Five, Future Work on zero transfer and number-theoretic structures, page eighteen, final paragraph before the references",
+        "path": "README.md",
+        "prior_credit": "Xingkun Song and Huiqiu Lin posed the question. The explicit criterion uses their walk power criterion in Section Three and their eigenvalue formula and spectral idempotent criterion in Section Four.",
+        "revision": "3c0d736a8f9a5f529267ee547c7cd5be9bd363e4",
+        "sha256": "74cc620f007e225e2bf5b13af9ae16044f92b396726b318ef9f6cf26191a55b6"
+      },
+      "state": "preparing",
+      "target_digest": "3dfccfeb1363e6929560c73a6451328e72f4fa50b43a9749cb53c9677e23b014"
+    }
+  }
 }
