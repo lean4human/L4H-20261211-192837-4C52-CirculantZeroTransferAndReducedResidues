@@ -24,6 +24,30 @@
           "value": "该判据直接从连接集确定哪些阶的单位根对应零转移，从而判断零转移顶点是否恰为循环剩余类环的可逆元。"
         }
       },
+      "review": {
+        "boundary_cases": "Time zero and matrix power zero exclude the origin from zero transfer. The graph of order one gives false on both sides of the biconditional. Divisor zero is excluded by positivity of the order.",
+        "correspondence": {
+          "conclusion": "The target states a biconditional. The zero transfer vertices are exactly the reduced residues precisely when the only passing divisor order for the common cyclotomic divisibility test is the graph order.",
+          "correspondence": "The canonical residue realizes the coprimality test. Spectral class sums and the minimal polynomial of each Fourier root translate entry vanishing to common divisibility, and each divisor order is realized.",
+          "definitions": "The cyclic vertex set, oriented arcs, Hermitian adjacency and time condition follow pages three, seven and eight. The target groups Fourier indices by equality of eigenvalues using rational polynomials.",
+          "hypotheses": "The order is positive, the connection set excludes zero and its negative does not intersect it, and the underlying undirected graph is connected.",
+          "reviewer": "site-review-R2RZL90V9DRS8LdsTGWciIWFXvcFtWL6lTjlP0Fqn08",
+          "scope": "This covers the Section Five classification question at all positive orders under the connected oriented circulant assumptions. The Section Four parity conjecture has its own question and proof record.",
+          "source_statement": "The final paragraph before the references on page eighteen asks for precise algebraic conditions on the generating set under which the zero transfer set equals the reduced residue system."
+        },
+        "dependencies": "The mathematical comparison uses Lemma Three dot One, equations Seven and Eleven, Lemma Four dot Two, and the rational minimal polynomial of a primitive root of unity. The target imports Mathlib.",
+        "domains": "The graph order and exponents of matrix powers are natural numbers. Vertices and Fourier indices are cyclic residues, adjacency entries are complex, and cyclotomic divisibility takes place over the rationals.",
+        "evidence": {
+          "audit_sha256": "5d8b549ab16b573214737dd538b733f239cfd537e80c2f0ee184166d404a6de8",
+          "owner_pull_request": 1,
+          "proposal_sha256": "af2f58a2a58abe9366c4ec6280f1c21125cd59ba6c5799ddaed65f91e10fba7d"
+        },
+        "nonvacuity": "The order twelve connected graph in Example Two exhibits the phenomenon. Directed cycles provide connected oriented inputs even when the phenomenon fails.",
+        "preparer": "site-publication-3c0d736a8f9a5f529267ee547c7cd5be9bd363e4",
+        "reviewer": "site-review-R2RZL90V9DRS8LdsTGWciIWFXvcFtWL6lTjlP0Fqn08",
+        "source_sha256": "74cc620f007e225e2bf5b13af9ae16044f92b396726b318ef9f6cf26191a55b6",
+        "target_digest": "3dfccfeb1363e6929560c73a6451328e72f4fa50b43a9749cb53c9677e23b014"
+      },
       "source": {
         "authors": [
           "Xingkun Song",
@@ -35,7 +59,7 @@
         "revision": "3c0d736a8f9a5f529267ee547c7cd5be9bd363e4",
         "sha256": "74cc620f007e225e2bf5b13af9ae16044f92b396726b318ef9f6cf26191a55b6"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "3dfccfeb1363e6929560c73a6451328e72f4fa50b43a9749cb53c9677e23b014"
     }
   }
